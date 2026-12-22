@@ -5,7 +5,7 @@ import path from 'node:path';
 export const PUBLISHER_NAME = 'Ayoush Hasan Ratul';
 export const CREATOR_CREDIT = 'Invented and Created by Ayoush Hasan Ratul';
 
-const DEFAULT_ADMIN_EMAIL = 'ratulhasan50111@gmail.com';
+const DEFAULT_ADMIN_EMAIL = '';
 export const INTERNAL_BUILD_VERSION = '2.3.0';
 const RELEASES_DIR = path.resolve(process.cwd(), 'releases');
 const CONFIG_DIR = path.resolve(process.cwd(), 'storage');
