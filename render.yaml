@@ -14,6 +14,8 @@ services:
         value: 22.14.0
       - key: GEMINI_API_KEY
         sync: false
+      - key: VITE_FIREBASE_API_KEY
+        sync: false
       - key: APP_URL
         sync: false
       - key: JARVIS_ADMIN_EMAIL
